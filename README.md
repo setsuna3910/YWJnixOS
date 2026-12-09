@@ -60,4 +60,4 @@ home-manager switch --flake '/etc/nixos#setsuna@nixos' --impure
 
 ## 版本控制
 
-仓库地址：[setsuna391/YWJnixOS](https://github.com/setsuna391/YWJnixOS)。目前 `/etc/nixos` 是独立目录，不是 Git 工作区；修改后需要同步到仓库工作区再提交。若以后直接从 Git 工作区构建 Flake，新增文件需先 `git add` 才会被纳入构建。
+仓库地址：[setsuna3910/YWJnixOS](https://github.com/setsuna3910/YWJnixOS)。目前 `/etc/nixos` 是独立目录，不是 Git 工作区；修改后需要同步到仓库工作区再提交。若以后直接从 Git 工作区构建 Flake，新增文件需先 `git add` 才会被纳入构建。
